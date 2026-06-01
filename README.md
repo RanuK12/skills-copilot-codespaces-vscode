@@ -8,3 +8,7 @@
 
 ## Propósito
 Centralizar configuraciones, prompts y extensiones para el ecosistema Copilot + Codespaces + VS Code.
+
+## Licencia
+
+MIT — © 2026 Ranuk IT Solutions | ranuk.dev
